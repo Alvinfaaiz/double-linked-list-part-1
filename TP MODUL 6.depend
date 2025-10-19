@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1760902104 source:d:\semester 3\struktur data prak\tp modul 6\main.cpp
+	<iostream>
+	"DLL.h"
+
+1760901356 d:\semester 3\struktur data prak\tp modul 6\dll.h
+	<iostream>
+
+1760902495 source:d:\semester 3\struktur data prak\tp modul 6\dll.cpp
+	"DLL.h"
+	<iostream>
+
